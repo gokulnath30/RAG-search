@@ -1,0 +1,4 @@
+qdrant_store/
+__pycache__/
+*.pyc
+*.pkl
